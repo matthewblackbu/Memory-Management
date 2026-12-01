@@ -192,4 +192,14 @@ CMakeFiles/vmtrace.dir/main.cpp.o: /home/matthewblackbu/folder/main.cpp \
  /usr/include/x86_64-linux-gnu/asm/ptrace.h \
  /usr/include/x86_64-linux-gnu/asm/ptrace-abi.h \
  /usr/include/x86_64-linux-gnu/asm/processor-flags.h \
- /usr/include/linux/const.h
+ /usr/include/linux/const.h /usr/include/x86_64-linux-gnu/sys/user.h \
+ /usr/include/c++/15/cstring /usr/include/string.h /usr/include/strings.h \
+ /usr/include/c++/15/vector /usr/include/c++/15/bits/stl_uninitialized.h \
+ /usr/include/c++/15/bits/stl_vector.h \
+ /usr/include/c++/15/bits/stl_bvector.h \
+ /usr/include/c++/15/bits/vector.tcc /usr/include/c++/15/algorithm \
+ /usr/include/c++/15/bits/stl_algo.h \
+ /usr/include/c++/15/bits/algorithmfwd.h \
+ /usr/include/c++/15/bits/stl_heap.h \
+ /usr/include/c++/15/bits/uniform_int_dist.h \
+ /usr/include/c++/15/bits/stl_tempbuf.h
