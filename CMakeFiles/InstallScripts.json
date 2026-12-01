@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/matthewblackbu/folder/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

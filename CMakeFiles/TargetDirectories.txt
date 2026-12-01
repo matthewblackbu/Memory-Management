@@ -1,0 +1,4 @@
+/home/matthewblackbu/folder/CMakeFiles/vmtrace.dir
+/home/matthewblackbu/folder/CMakeFiles/short-loop.dir
+/home/matthewblackbu/folder/CMakeFiles/edit_cache.dir
+/home/matthewblackbu/folder/CMakeFiles/rebuild_cache.dir
